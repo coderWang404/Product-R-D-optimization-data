@@ -1,0 +1,166 @@
+手机, part-of, 电池  
+手机, part-of, 后置摄像头  
+手机, part-of, 前置摄像头  
+手机, part-of, 屏幕  
+手机, part-of, 机身内存  
+手机, part-of, 运行内存  
+手机, part-of, 操作系统  
+手机, part-of, 充电模块  
+手机, part-of, 玻璃材质  
+手机, part-of, 机身  
+手机, part-of, 传感器  
+手机, part-of, 存储卡槽  
+手机, part-of, 扬声器  
+手机, part-of, 数据线接口  
+手机, part-of, 耳机接口  
+手机, part-of, SIM卡槽  
+手机, part-of, 铰链  
+手机, part-of, 处理器  
+手机, part-of, 主板  
+
+电池, part-of, 充电模块  
+电池, part-of, 电池仓  
+充电模块, part-of, 有线充电系统  
+充电模块, part-of, 无线充电系统  
+无线充电系统, part-of, 反向充电功能  
+电池, part-of, 手机电源系统  
+
+后置摄像头, part-of, 摄像头模组  
+前置摄像头, part-of, 摄像头模组  
+摄像头模组, part-of, 屏幕盖板  
+摄像头模组, part-of, 机身背部  
+后置摄像头, part-of, 主摄镜头  
+后置摄像头, part-of, 超广角镜头  
+后置摄像头, part-of, 长焦镜头  
+长焦镜头, part-of, OIS光学防抖组件  
+OIS光学防抖组件, part-of, 后置摄像头  
+闪光灯, part-of, 后置摄像头  
+
+屏幕, part-of, 外屏  
+屏幕, part-of, 内屏  
+外屏, part-of, 昆仑玻璃  
+内屏, part-of, 可折叠柔性OLED屏  
+可折叠柔性OLED屏, part-of, 铰链  
+外屏, part-of, OLED面板  
+内屏, part-of, OLED面板  
+OLED面板, part-of, 屏幕驱动电路  
+屏幕, part-of, 触摸屏  
+触摸屏, part-of, 全贴合层  
+全贴合层, part-of, 屏幕  
+
+机身内存, part-of, 存储系统  
+运行内存, part-of, 存储系统  
+存储系统, part-of, 主板  
+NM存储卡, part-of, 存储卡槽  
+存储卡槽, part-of, 主板  
+
+操作系统, part-of, 主板  
+处理器, part-of, 主板  
+主板, part-of, 机身框架  
+
+传感器, part-of, 环境光传感器  
+传感器, part-of, 接近传感器  
+传感器, part-of, 红外传感器  
+传感器, part-of, 指纹传感器  
+传感器, part-of, 霍尔传感器  
+传感器, part-of, 陀螺仪  
+传感器, part-of, 指南针  
+传感器, part-of, NFC芯片  
+传感器, part-of, 气压计  
+传感器, part-of, 重力传感器  
+传感器, part-of, 姿态感应器  
+传感器, part-of, 激光对焦传感器  
+传感器, part-of, 色温传感器  
+指纹传感器, part-of, 侧边按键  
+NFC芯片, part-of, 无线通信模块  
+
+扬声器, part-of, 立体声扬声器系统  
+立体声扬声器系统, part-of, 音频输出模块  
+音频输出模块, part-of, 主板  
+
+数据线接口, part-of, USB Type-C端口  
+USB Type-C端口, part-of, 数据传输模块  
+数据传输模块, part-of, 主板  
+耳机接口, part-of, USB Type-C端口  
+
+SIM卡槽, part-of, 双卡托架  
+双卡托架, part-of, 机身框架  
+SIM卡槽, part-of, NM存储卡槽  
+
+铰链, part-of, 折叠结构  
+折叠结构, part-of, 机身框架  
+铰链, part-of, 耐久转轴  
+耐久转轴, part-of, 内屏支撑结构  
+
+处理器, part-of, CPU  
+处理器, part-of, GPU  
+CPU, part-of, 主板  
+GPU, part-of, 图形处理单元  
+
+电池, works-with, 充电模块  
+充电模块, works-with, 有线充电系统  
+充电模块, works-with, 无线充电系统  
+无线充电系统, works-with, 反向充电功能  
+反向充电功能, works-with, 其他设备  
+
+后置摄像头, works-with, OIS光学防抖组件  
+后置摄像头, works-with, 闪光灯  
+后置摄像头, works-with, 激光对焦传感器  
+前置摄像头, works-with, 屏幕  
+摄像头模组, works-with, 图像处理引擎  
+图像处理引擎, works-with, 处理器  
+
+屏幕, works-with, 触摸屏  
+外屏, works-with, 手势导航  
+内屏, works-with, 分屏功能  
+屏幕, works-with, 环境光传感器  
+环境光传感器, works-with, 自适应亮度调节  
+接近传感器, works-with, 通话自动熄屏  
+指纹传感器, works-with, 安全解锁  
+面部识别, works-with, 前置摄像头  
+前置摄像头, works-with, 人脸识别系统  
+
+扬声器, works-with, 音频解码器  
+音频解码器, works-with, 处理器  
+立体声扬声器系统, works-with, 华为Histen音效  
+
+数据线接口, works-with, OTG功能  
+OTG功能, works-with, 外接设备  
+USB Type-C端口, works-with, 快充协议  
+快充协议, works-with, 充电模块  
+
+NFC芯片, works-with, 移动支付系统  
+NFC芯片, works-with, 华为钱包  
+NFC芯片, works-with, 门禁卡模拟  
+
+处理器, works-with, 运行内存  
+处理器, works-with, 机身内存  
+处理器, works-with, GPU  
+GPU, works-with, 游戏渲染  
+处理器, works-with, AI隔空操控  
+AI隔空操控, works-with, 陀螺仪  
+AI隔空操控, works-with, 姿态感应器  
+
+陀螺仪, works-with, 游戏体感控制  
+指南针, works-with, 导航软件  
+GPS, works-with, 定位系统  
+北斗卫星, works-with, 双向卫星消息  
+红外传感器, works-with, 智能遥控  
+
+铰链, works-with, 内屏  
+铰链, works-with, 外屏  
+可折叠柔性OLED屏, works-with, 铰链  
+耐久转轴, works-with, 折叠检测  
+
+SIM卡槽, works-with, 双卡双待功能  
+双卡双待功能, works-with, 蜂窝网络模块  
+蜂窝网络模块, works-with, 5G网络  
+
+存储卡槽, works-with, NM存储卡  
+NM存储卡, works-with, 存储扩展功能  
+
+侧边指纹传感器, works-with, 电源键  
+电源键, part-of, 机身侧面  
+
+手机, part-of, 侧边按键  
+侧边按键, part-of, 机身框架
